@@ -1,0 +1,32 @@
+{
+	"schemaVersion": 1,
+	"id": "shape_shifter_263",
+	"version": "${version}",
+	"name": "Shape Shifter 26.3",
+	"description": "Can ve blok formuna donus, ozelliklerini kullan ve istenildigi anda eski haline geri don.",
+	"authors": [
+		"Copilot"
+	],
+	"contact": {
+		"homepage": "https://github.com/",
+		"sources": "https://github.com/"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/shape_shifter_263/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.github.shape_shifter.ShapeShifterMod"
+		],
+		"client": [
+			"com.github.shape_shifter.client.ShapeShifterClient"
+		]
+	},
+	"mixins": [],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

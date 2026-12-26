@@ -87,7 +87,7 @@ public class ShapeShifterMod implements ModInitializer {
 		}
 		MORPHS.put(player.getUUID(), new Morph(MorphKind.ENTITY, location.toString()));
 		player.displayClientMessage(Component.literal("§bCanli formu: §f" + location.getPath()), true);
-		player.level().sendParticles(net.minecraft.core.particles.ParticleTypes.ENCHANT,
+		player.serverLevel().sendParticles(net.minecraft.core.particles.ParticleTypes.ENCHANT,
 			player.getX(), player.getY() + 1.0, player.getZ(), 40, 0.6, 0.8, 0.6, 0.15);
 		return 1;
 	}
@@ -102,7 +102,7 @@ public class ShapeShifterMod implements ModInitializer {
 		}
 		MORPHS.put(player.getUUID(), new Morph(MorphKind.BLOCK, location.toString()));
 		player.displayClientMessage(Component.literal("§eBlok formu: §f" + location.getPath()), true);
-		player.level().sendParticles(net.minecraft.core.particles.ParticleTypes.CRIT,
+		player.serverLevel().sendParticles(net.minecraft.core.particles.ParticleTypes.CRIT,
 			player.getX(), player.getY() + 1.0, player.getZ(), 40, 0.6, 0.8, 0.6, 0.15);
 		return 1;
 	}
